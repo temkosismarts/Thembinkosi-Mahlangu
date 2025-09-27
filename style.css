@@ -7,7 +7,7 @@ box-sizing: border-box;
 /*body styling*/
 body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: grey;
+    background-color:black;
     color: white;
     line-height: 1.6;
     padding: 20px; 
@@ -23,14 +23,14 @@ h1{
     width: 100%;
     text-align: center;
     border-radius: 100px;
-    background-color: gray;
-    margin-bottom: 5px;
+    background-color: rgb(33, 31, 31);
+    margin-bottom: 20px;
 }
 .small-sections{
     border-width: 5px;
     border-style: solid;    
     border-color: ghostwhite;
-    background-color:gray;
+    background-color:rgb(33, 31, 31);
     flex: 1;
     padding: 5px;
 }
@@ -49,22 +49,26 @@ h1{
 .about-me{
     border-width: 5px;
     border-style: solid; 
-    margin-top: 5px;
-    background-color: gray;
+    margin-top: 20px;
+    background-color:rgb(33, 31, 31);
     padding: 5px;
-    margin-bottom: 5px;
+    margin-bottom: 20px;
 
 }
 
 img {
     border-radius: 100px;
 }
-.interest-sections{
+.Interest{
     border-width: 5px;
-     border-style: solid;    
+    border-style: solid;    
     border-color: ghostwhite;
-    background-color: gray;
+    background-color: rgb(33, 31, 31);
     flex: 1;
-    padding: 5px;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
 
 }
