@@ -1,0 +1,70 @@
+/*General Reset*/
+*{
+margin :0;
+padding :0;
+box-sizing: border-box;
+}
+/*body styling*/
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: grey;
+    color: white;
+    line-height: 1.6;
+    padding: 20px; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+
+}
+h1{
+    border-width: 5px;
+    border-style: solid;    
+    border-color: ghostwhite;
+    width: 100%;
+    text-align: center;
+    border-radius: 100px;
+    background-color: gray;
+    margin-bottom: 5px;
+}
+.small-sections{
+    border-width: 5px;
+    border-style: solid;    
+    border-color: ghostwhite;
+    background-color:gray;
+    flex: 1;
+    padding: 5px;
+}
+
+.big-sections{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    padding: 5px;
+}
+.big-sections-2{
+    display: flex;
+    flex-direction: row;
+    
+}
+.about-me{
+    border-width: 5px;
+    border-style: solid; 
+    margin-top: 5px;
+    background-color: gray;
+    padding: 5px;
+    margin-bottom: 5px;
+
+}
+
+img {
+    border-radius: 100px;
+}
+.small-sections{
+    border-width: 5px;
+    /* border-style: solid;     */
+    border-color: ghostwhite;
+    background-color: gray;
+    flex: 1;
+    padding: 5px;
+
+}
